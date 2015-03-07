@@ -1,1 +1,1 @@
-Welcome to the gulp-type wiki!
+Welcome to the gulp-typescript wiki!
